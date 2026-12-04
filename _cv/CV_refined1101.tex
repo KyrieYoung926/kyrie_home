@@ -1,0 +1,276 @@
+%-------------------------
+% Resume in Latex
+% Author : Sidratul Muntaha Ahmed
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article} % 增大正文字号以提升可读性
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{needspace}
+\usepackage{microtype}
+\setlength{\emergencystretch}{1.5em}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% 适度留白，舒展版面
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% 章节与正文间距
+\titleformat{\section}{
+  \scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule]
+
+\titlespacing*{\section}{0pt}{13pt}{6pt}
+\linespread{1.18}
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \Needspace{5\baselineskip}
+  \item
+    \begin{tabularx}{0.97\linewidth}[t]{@{}>{\raggedright\arraybackslash}X@{\hspace{10pt}}r@{}}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabularx}\vspace{-1pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabularx}{0.97\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{10pt}}r@{}}
+      \small#1 & #2 \\
+    \end{tabularx}\vspace{-1pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, topsep=1pt, parsep=0pt, itemsep=6pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-2pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=1pt, parsep=0pt, itemsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+% 优化后的 Publication 样式
+\newcommand{\resumePublication}[5]{
+  \item \small
+    \textbf{[\arabic{enumi}]} #1 --- \textit{#2}
+    \ifx&#3&\else {\color{blue}\href{#3}{[Project]}} \fi
+    \ifx&#4&\else {\color{blue}\href{#4}{[arXiv]}} \fi
+    \ifx&#5&\else {\color{blue}\href{#5}{[PDF]}} \fi
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Xun Yang (Kyrie)} \\ \vspace{2pt}
+    \small Tel: +86-13974588661 $|$ Email: \href{mailto:xyang162@connect.hkust-gz.edu.cn}{\underline{xyang162@connect.hkust-gz.edu.cn}} $|$ 
+    Web: \href{https://kyrieyoung.notion.site/demos}{\underline{Demos}} \\
+    \footnotesize 1st Du Xue Rd, Nansha District, Guangzhou, Guangdong, China
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+      \resumeSubheading
+      {University of Oxford}{Oxford, UK}
+      {Visiting Student, \href{https://articulated.robots.ox.ac.uk/}{ARG}, \href{https://ori.ox.ac.uk/}{Oxford Robotics Institute}, Supervised by \href{https://ihavoutis.github.io/}{\underline{\textbf{Prof. Ioannis Havoutis}}}}{Aug 2026 - Dec 2026}
+      
+    \resumeSubheading
+      {Hong Kong University of Science and Technology}{Guangzhou, China}
+      {M.Phil. in Artificial Intelligence, Information Hub, Supervised by \href{https://junweiliang.me}{\underline{\textbf{Prof. Junwei Liang}}}}{Aug 2024 - Oct 2026}
+
+    \resumeSubheading
+      {Harbin Institute of Technology}{Shenzhen, China}
+      {B.Eng. in Automation, School of Mechanical Engineering and Automation}{Sep 2020 - Jun 2024}
+      \resumeItemListStart
+        \resumeItem{\textit{Exchange:} Innobay Bootcamp, Division of Integrative Systems and Design, \textbf{HKUST} (Jun 2024 - Jul 2024)}
+        \resumeItem{\textit{Exchange:} Oxford Prospects Program, Pembroke College, \textbf{University of Oxford} (Jan 2024 - Feb 2024)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+\begin{enumerate}[
+    leftmargin=0.15in,
+    label={},
+    topsep=0pt,
+    parsep=0pt,
+    itemsep=4pt
+]
+    \resumePublication
+      {Zhihao Tian*, Zifan Wang*, Enzheng Zhu, \textbf{Xun Yang}, Jialong Qin, Mengbo Wang, Junwei Liang, ATHLETE: Learning Reactive Humanoid Tennis via Trajectory-Guided Motion Matching}
+      {Under Review}{https://hazintihoa.github.io/ATHLETE/} {https://arxiv.org/abs/2610.13572} {https://arxiv.org/pdf/2610.13572}
+    \resumePublication
+      {\textbf{Xun Yang}, ..., Junwei Liang, “One Motion, Diverse Strokes: A Kinematics-Aware Adaptive Event Prior for Vision-Guided Humanoid Tennis Striking”}
+      {Under Review}{} {} {}
+      
+    \resumePublication
+      {Zifan Wang\textsuperscript{*}, \textbf{Xun Yang}\textsuperscript{*}, ..., Junwei Liang, “End-to-End Humanoid Robot \linebreak Safe and Comfortable Locomotion Policy”}
+      {}{https://github.com/aCodeDog/SafeHumanoidsPolicy}{https://arxiv.org/abs/2508.07611}{https://arxiv.org/pdf/2508.07611}
+      
+    \resumePublication
+      {Yufei Jia, ..., \textbf{Xun Yang}, ..., Guyue Zhou, “GS-Playground: A High-Throughput Photorealistic Simulator for Vision-Informed Robot Learning”}
+      {\textbf{RSS 2026}}{https://gsplayground.github.io/} {https://arxiv.org/abs/2604.25459} {https://arxiv.org/pdf/2604.25459}
+      
+    \resumePublication
+      {Zifan Wang, Teli Ma, Yufei Jia, \textbf{Xun Yang}, ..., Junwei Liang, “Omni-Perception: Omnidirectional Collision Avoidance for Legged Locomotion in Dynamic Environments”}
+      {\textbf{CoRL 2025 (Oral, Top 5\%)}}{https://acodedog.github.io/OmniPerceptionPages/}{https://arxiv.org/abs/2505.19214}{https://acodedog.github.io/OmniPerceptionPages/static/papers/OmniPerception.pdf}
+\end{enumerate}
+
+%-----------RESEARCH EXPERIENCE-----------
+\section{Research Experience}
+\resumeSubHeadingListStart
+
+    % Ongoing Research
+    \resumeProjectHeading
+      {\textbf{CatchItMan: Perception-Driven Humanoid Bimanual Catching} [\underline{\href{https://play.kyrielab.com}{Demo}}]}
+      {Ongoing}
+    \resumeItemListStart
+      \resumeItem{Developing a whole-body RL framework for dynamic single-handed and bimanual ball catching on humanoid robots}
+      \resumeItem{Integrating depth-based perception / MoCap, ball trajectory prediction, policy distillation, and sim2real transfer.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{MultiMimic: Multi-Robot Collaborative Loco-Manipulation via Differentiable World Model}}
+      {Ongoing}
+    \resumeItemListStart
+      \resumeItem{Learning coordinated multi-humanoid behaviors through multi-agent motion imitation for collaborative loco-manipulation tasks.}
+    \resumeItemListEnd
+
+    % Past Research
+    \resumeProjectHeading
+      {\textbf{APOLLO: Adaptive Perception-driven cOntrol for Long-horizon Loco-manipulation} [\underline{\href{https://kyrieyoung.notion.site/demos}{Demo}}]}
+      {}
+    \resumeItemListStart
+      \resumeItem{Developed a hierarchical RL framework integrating exteroceptive vision with whole-body control for autonomous humanoid loco-manipulation tasks.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{A Human-Centric Whole-Body Teleoperation Framework for Unitree G1} [\underline{\href{https://kyrieyoung.notion.site/demos}{Demo}}]}
+      {}
+    \resumeItemListStart
+      \resumeItem{Built a whole-body teleoperation system for the Unitree G1 humanoid robot using Apple Vision Pro.}
+    \resumeItemListEnd
+
+    % Undergraduate Research
+    \resumeSubheading
+      {Undergraduate Research in Bio-Sensing / Robotic Mechanism Design}
+      {}
+      {Research Assistant (Supervisors:
+       \href{https://homepage.hit.edu.cn/wangzhiyong?lang=en}{\underline{Prof. Zhiyong Wang}} /
+       \href{https://homepage.hit.edu.cn/zhangyangkun?lang=en}{\underline{Prof. Yangkun Zhang}})}
+      {Oct 2023 -- May 2024}
+
+\resumeSubHeadingListEnd
+
+
+%-----------WORK EXPERIENCE-----------
+\newpage
+\section{Work Experience}
+\begingroup
+  \renewcommand{\resumeSubheading}[4]{%
+    \begin{tabularx}{0.97\linewidth}[t]{@{}>{\raggedright\arraybackslash}X@{\hspace{10pt}}r@{}}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabularx}\par
+  }
+  \renewcommand{\resumeItemListStart}{\begin{itemize}[topsep=0pt, partopsep=0pt, parsep=0pt, itemsep=2pt]}
+  \renewcommand{\resumeItemListEnd}{\end{itemize}\par}
+  \begin{itemize}[leftmargin=0.15in, label={}, topsep=0pt, parsep=0pt, partopsep=0pt, itemsep=6pt]
+    \item\begin{minipage}[t]{\linewidth}
+    \resumeSubheading
+      {\href{https://kinetix.tech/}{\underline{Kinetix AI}}}{Shenzhen, China}
+      {Reinforcement Learning Algorithm Intern}{May 2026 - Aug 2026}
+      \resumeItemListStart
+        \resumeItem{Developed Flow Matching policies for whole-body control on full-size humanoid robots.}
+        \resumeItem{Built policy distillation pipeline to compress multiple expert robot policies into single deployable model.}
+      \resumeItemListEnd
+    \end{minipage}
+    \item\begin{minipage}[t]{\linewidth}
+    \resumeSubheading
+    {\href{https://www.robotstorm.tech/}{\underline{Guangdong Robot Storm Co., Ltd.}}}{Shenzhen, China}
+      {Robot Algorithm Engineer Intern}{Mar 2024 - Jun 2024}
+      \resumeItemListStart
+        \resumeItem{Developed an LLM-powered Whole-Body-Massage Robot using tactile sensors and hybrid force/position control.}
+        \resumeItem{Demonstrated the system at Miracle Plus (Beijing), successfully contributing to securing a major investment round.}
+      \resumeItemListEnd
+    \end{minipage}
+    \item\begin{minipage}[t]{\linewidth}
+    \resumeSubheading
+    {\href{https://www.novoage.com/}{\underline{Shenzhen Novoage Energy Technology Co., Ltd.}}}
+      {Shenzhen, China}
+      {Embedded Software Engineer Intern}{Jul 2023 - Oct 2023}
+      \resumeItemListStart
+        \resumeItem{Optimized communication protocols among BMS, ARM boards, and PCs.}
+      \resumeItemListEnd
+    \end{minipage}
+  \resumeSubHeadingListEnd
+\endgroup
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}, topsep=1pt, parsep=0pt, itemsep=6pt]
+    \small{\item{
+        \textbf{Programming \& Frameworks:} Python, C++, C, PyTorch, Isaac Lab, MuJoCo, MJLab, ROS, Isaac Gym, Genesis \\
+        \textbf{Methods:} PPO, AMP, DAgger, Teacher-Student Distillation, DeepMimic, SuperMimic, GVHMR, GMR, IK, FK \\
+        \textbf{Robotics Hardware:} Unitree G1/Go2/H2, Dex3 Hands, UFactory xArm, Vicon/OptiTrack, Livox Mid-360, RealSense D455, 6D F/T Sensors, Apple Vision Pro
+    }}
+\end{itemize}
+
+%-----------AWARDS & SKILLS-----------
+\Needspace{8\baselineskip}
+\section{Awards \& Professional Communication}
+  \resumeItemListStart
+    \resumeItem{\textbf{Awards:} Outstanding MPhil Graduation Project (2026), Full Postgraduate Studentship (2024-2026), Innovation Special Prize (2025), Best Oral Presentation Award (Top 2\%, 2025), Most Innovative Award (Innobay, 2024).}
+    \resumeItem{\textbf{Community:} Producing \textbf{Isaac Lab} tutorials on \href{https://space.bilibili.com/2068165497}{\underline{Bilibili}} (3k subs, 100k+ views). Delivered simulation tutorials during HKUST Orientation (2025).}
+\end{itemize}
+
+
+
+
+%-----------EXTRACURRICULAR LIFE-----------
+\section{Extracurricular Life}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{President of English Association of HIT}}{Jul 2021 - Sep 2023}
+      \resumeItemListStart
+        \resumeItem{Led a 400+ member club; organized 20+ English Corners and co-founded the regional English Association League with THU and PKU graduate clubs.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}
