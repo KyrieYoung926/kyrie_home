@@ -29,15 +29,6 @@ B.Eng. in Automation, School of Mechanical Engineering and Automation · Septemb
 
 ## Research experience
 
-**[SwiftCatch: Egocentric Agile Whole-Body Ball Catching for Humanoid Robots](https://play.kyrielab.com)** · Ongoing
-
-- Developing a whole-body RL framework for dynamic single-handed and bimanual ball catching on humanoid robots.
-- Integrating depth-based perception / MoCap, ball trajectory prediction, policy distillation, and sim-to-real transfer.
-
-**[MultiMimic: Multi-Robot Collaborative Loco-Manipulation via Differentiable World Model]({{ '/projects/multimimic/' | relative_url }})** · Ongoing
-
-- Learning coordinated multi-humanoid behaviors through multi-agent motion imitation for collaborative loco-manipulation tasks.
-
 **[APOLLO: Adaptive Perception-driven cOntrol for Long-horizon Loco-manipulation]({{ '/projects/apollo/' | relative_url }})**
 
 - Developed a hierarchical RL framework integrating exteroceptive vision with whole-body control for autonomous humanoid loco-manipulation tasks.
