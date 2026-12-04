@@ -218,6 +218,7 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - trip/
   - README.md
   - docs/
   - bin/
