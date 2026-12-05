@@ -2,7 +2,7 @@
 
 Personal academic website built with [al-folio](https://github.com/alshedivat/al-folio) and Jekyll.
 
-- Website: **https://me.kyrielab.com**
+- Website: **https://kyrielab.com**
 - SwiftCatch: **https://play.kyrielab.com**
 - Source: **https://github.com/KyrieYoung926/kyrie_home**
 
@@ -17,6 +17,10 @@ push main → GitHub Actions builds Jekyll → deploy branch → Cloudflare Page
 GitHub Actions runs `.github/workflows/deploy.yml` on every push to `main` and supports a manual run from the Actions tab. It installs the locked Ruby/Bundler dependencies, builds with explicit UTF-8 encoding, tests the branch publisher, and publishes **the contents of `_site/` at the root of `deploy`**. Only successful builds update that branch; its commit history is preserved.
 
 Website content and `_config.yml` remain on `main`. Do not edit generated files on `deploy`.
+
+### Local deployment
+
+Run `./bin/deploy-local.sh` from the repository root to build the current commit, publish to `deploy`, and verify the publication titles and CV on kyrielab.com. Use `--build-only` for a local check. The script uses the active Ruby/Bundler installation. An optional machine-local Bash environment file can be selected with `git config --local homepage.buildEnv /absolute/path/to/env.sh`.
 
 ### Manual GitHub setup
 
@@ -40,7 +44,7 @@ After `deploy` exists, update the **existing** Pages project connected to this r
 
 Remove the old `RUBY_VERSION` and `JEKYLL_ENV` variables from Cloudflare; Ruby runs in GitHub Actions now. Keep automatic production deployments enabled. If custom build watch paths were configured, make sure they include the generated files on `deploy` (using all paths is simplest).
 
-Save the settings, deploy the latest `deploy` commit, and check the Pages URL and `me.kyrielab.com`. Preserve the existing custom-domain association and DNS configuration when they already point to this Pages project. If the domain still points to the old Tunnel, bind it through Pages **Custom domains** and change only the `me` record when ready.
+Save the settings, deploy the latest `deploy` commit, and verify `https://kyrielab.com`.
 
 No Cloudflare settings or DNS are changed by committing this workflow. GitHub Pages does not need to be enabled.
 
